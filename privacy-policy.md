@@ -12,8 +12,17 @@ operate this tool.
 What we do not do: we do not sell, rent, or share data with third parties; we do
 not access accounts other than the owner's; we do not use the data for advertising.
 
-Data processing: data is processed only to operate the tool and to prepare this
-access request.
+Derived metrics: any custom metrics computed from retrieved data are labeled as
+generated independently by this tool, not sourced directly from YouTube's API.
+Stored statistics are kept for up to 36 calendar months; other data (video titles,
+creator names, comment text) follows the 30-day refresh and deletion policy.
+
+Deletion: you can remove stored data by deleting this repository or revoking access
+at https://myaccount.google.com/. The tool retains no data on third-party servers.
+
+Links:
+- Google Privacy Policy: https://policies.google.com/privacy
+- YouTube API Services Terms / Developer Policies: https://developers.google.com/youtube/terms/developer-policies
 
 Contact: use the GitHub issue page of this repository.
 
